@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Tabula provides an AI‑powered platform for creating analytical presentations and slide decks. Users can upload CSV or Excel data, and the system suggests charts, generates narratives, and assembles complete slides automatically. The service runs locally in the browser, storing work client‑side unless a user creates an account for cloud storage. It targets analysts, marketers, and business teams seeking rapid data‑driven visual storytelling without manual design effort.
+Tabula Studio is an AI‑powered analytical presentation platform that enables users to upload CSV or Excel data, automatically generate charts, narratives, and complete slide decks. The service offers a free tier and cloud‑saved projects, focusing on turning raw data into visual insights with minimal manual effort.
 
-**Areas:** AI · Data Visualization · Presentation · Analytics · SaaS
+**Areas:** AI · Analytics · Data-Visualization · Presentation-Tool · SaaS
 
 ## Tabula on APIs.io
 
@@ -90,7 +90,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 2.2** — minimal · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 2.2** — minimal · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
@@ -101,7 +101,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 0.0 |
 | Access clarity | 0.0 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 3.1** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -127,9 +127,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
 **Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
